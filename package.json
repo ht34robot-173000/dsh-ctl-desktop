@@ -1,0 +1,53 @@
+{
+  "name": "dsh-ctl-desktop",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness 桌面版生命周期控制：开机自启（设置里一个开关）、状态查询、优雅停止。自启指向 Electron 外壳而不是 Host 子进程，用 .lnk 快捷方式以支持中文路径。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop",
+    "autostart",
+    "startup",
+    "lifecycle"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ht34robot-173000/dsh-ctl-desktop.git"
+  },
+  "homepage": "https://github.com/ht34robot-173000/dsh-ctl-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/ht34robot-173000/dsh-ctl-desktop/issues"
+  },
+  "author": "ht34robot-173000",
+  "license": "MIT"
+}

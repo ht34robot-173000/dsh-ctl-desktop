@@ -1,0 +1,12 @@
+# ============================================================================
+# dsh-ctl-desktop —— bundle patch
+# ============================================================================
+# 只插入一条 plugin row。name 必须与 package.json 的 name 一致，
+# Loader 会按这个名字从 profile 的 node_modules 里解析模块。
+#
+# 用户的 profile cordis.patch.yml 在本层之后应用，可以按 id 覆盖这里的 config。
+# ============================================================================
+
+- insert:
+    - id: dsh-ctl-desktop
+      name: dsh-ctl-desktop
